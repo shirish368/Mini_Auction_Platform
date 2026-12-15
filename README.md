@@ -3,7 +3,8 @@
 BidX is a modern, backend-ready React + Tailwind CSS frontend for a curated online mini-auction marketplace tailored for Indian Rupees (INR).
 
 ---
-
+vercel link:
+https://mini-auction-platform.vercel.app/
 ## Overview
 
 - **Three Role Workspaces:** Dedicated dashboards and flows for **Buyers**, **Sellers**, and **Administrators**, alongside a public marketplace.

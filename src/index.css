@@ -1,0 +1,83 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    font-family: Inter, system-ui, -apple-system, sans-serif;
+    color: #0F1535;
+    background-color: #F7F8FC;
+    scroll-behavior: smooth;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: 'Plus Jakarta Sans', Inter, system-ui, sans-serif;
+  }
+
+  button:focus-visible,
+  a:focus-visible,
+  input:focus-visible,
+  select:focus-visible,
+  textarea:focus-visible,
+  [tabindex]:focus-visible {
+    outline: 2px solid #5B4BDB;
+    outline-offset: 2px;
+  }
+}
+
+@layer utilities {
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+
+  .skeleton-shimmer {
+    background: linear-gradient(90deg, #ECEEF6 25%, #F7F8FC 50%, #ECEEF6 75%);
+    background-size: 200% 100%;
+    animation: shimmer 1.6s infinite linear;
+  }
+
+  .type-display {
+    @apply font-display text-4xl sm:text-5xl font-extrabold tracking-tight leading-[1.1] text-ink;
+  }
+
+  .type-h1 {
+    @apply font-display text-2xl sm:text-3xl font-bold tracking-tight text-ink;
+  }
+
+  .type-h2 {
+    @apply font-display text-xl sm:text-2xl font-bold tracking-tight text-ink;
+  }
+
+  .type-h3 {
+    @apply font-display text-lg font-bold text-ink;
+  }
+
+  .type-h4 {
+    @apply font-display text-base font-semibold text-ink;
+  }
+
+  .type-body {
+    @apply text-sm sm:text-[15px] leading-relaxed text-ink;
+  }
+
+  .type-small {
+    @apply text-xs sm:text-sm text-muted;
+  }
+
+  .type-caption {
+    @apply text-xs text-muted;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

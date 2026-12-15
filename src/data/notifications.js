@@ -1,0 +1,83 @@
+const minsAgo = (m) => new Date(Date.now() - m * 60 * 1000).toISOString();
+const hoursAgo = (h) => new Date(Date.now() - h * 60 * 60 * 1000).toISOString();
+
+export const INITIAL_WATCHLIST = [
+  { user: 'u_65f1a0000000000000000001', auction: 'a_65f2b0000000000000000001' },
+  { user: 'u_65f1a0000000000000000001', auction: 'a_65f2b0000000000000000002' },
+  { user: 'u_65f1a0000000000000000001', auction: 'a_65f2b0000000000000000003' },
+  { user: 'u_65f1a0000000000000000001', auction: 'a_65f2b0000000000000000004' },
+  { user: 'u_65f1a0000000000000000001', auction: 'a_65f2b0000000000000000008' },
+];
+
+export const NOTIFICATIONS = [
+  {
+    _id: 'n_65f4d0000000000000000001',
+    user: 'u_65f1a0000000000000000001',
+    type: 'outbid',
+    title: 'You were outbid',
+    message: 'Someone placed ₹79,000 on iPhone 15 Pro 256GB Natural Titanium.',
+    auction: 'a_65f2b0000000000000000002',
+    isRead: false,
+    createdAt: minsAgo(14),
+  },
+  {
+    _id: 'n_65f4d0000000000000000002',
+    user: 'u_65f1a0000000000000000001',
+    type: 'ending_soon',
+    title: 'Watched auction ending soon',
+    message: 'Apple MacBook Pro 14" M3 Pro closes in under 20 minutes.',
+    auction: 'a_65f2b0000000000000000001',
+    isRead: false,
+    createdAt: minsAgo(25),
+  },
+  {
+    _id: 'n_65f4d0000000000000000003',
+    user: 'u_65f1a0000000000000000001',
+    type: 'outbid',
+    title: 'You were outbid',
+    message: 'Current highest bid on Omega Seamaster Diver 300M is now ₹2,65,000.',
+    auction: 'a_65f2b0000000000000000004',
+    isRead: true,
+    createdAt: hoursAgo(2),
+  },
+  {
+    _id: 'n_65f4d0000000000000000004',
+    user: 'u_65f1a0000000000000000001',
+    type: 'won',
+    title: 'Congratulations! You won an auction',
+    message: 'You won Leica M6 TTL 0.72 Rangefinder for ₹1,70,000.',
+    auction: 'a_65f2b0000000000000000020',
+    isRead: false,
+    createdAt: hoursAgo(22),
+  },
+  {
+    _id: 'n_65f4d0000000000000000005',
+    user: 'u_65f1a0000000000000000015',
+    type: 'new_bid',
+    title: 'New bid received',
+    message: 'A buyer bid ₹79,000 on iPhone 15 Pro 256GB Natural Titanium.',
+    auction: 'a_65f2b0000000000000000002',
+    isRead: false,
+    createdAt: minsAgo(14),
+  },
+  {
+    _id: 'n_65f4d0000000000000000006',
+    user: 'u_65f1a0000000000000000015',
+    type: 'listing_rejected',
+    title: 'Listing requires changes',
+    message: 'Full-Grain Lambskin Biker Jacket needs a care-label photo.',
+    auction: 'a_65f2b0000000000000000027',
+    isRead: false,
+    createdAt: hoursAgo(18),
+  },
+  {
+    _id: 'n_65f4d0000000000000000007',
+    user: 'u_65f1a0000000000000000024',
+    type: 'listing_approved',
+    title: '3 listings awaiting approval',
+    message: 'Review Technics SL-1200MK7 and 2 other listings in the queue.',
+    auction: 'a_65f2b0000000000000000024',
+    isRead: false,
+    createdAt: hoursAgo(2),
+  },
+];
